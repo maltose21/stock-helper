@@ -1,0 +1,14 @@
+daily/2026-12-04.md
+  h_31c54a45c69b64 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "2cefc01dbecde2df062e66fb9a5928b35f243a31",
+  "prompts": {},
+  "humans": {
+    "h_31c54a45c69b64": {
+      "author": "maltose21 <maltose21@users.noreply.github.com>"
+    }
+  }
+}
